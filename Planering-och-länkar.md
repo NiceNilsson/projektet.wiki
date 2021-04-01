@@ -18,4 +18,6 @@ Använd pappas bilder
 
 Fråga peter om vad man ska använda javascript till
 
+Länk till drivedokument med veckoplanering: https://docs.google.com/spreadsheets/d/1DkxOGjG-iX8q4Sd2BuzR_STlDfq4REX8MkSEuDipJrc/edit#gid=0
+
 https://css-tricks.com/a-guide-to-the-responsive-images-syntax-in-html/ 
