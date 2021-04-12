@@ -19,3 +19,7 @@ Vidare utveckling av layout
 2021-04-01
 
 Utvecklar vidare med layouten. Problem uppstår men lös snabbt. Började jobba med bilderna.
+
+2021-04-12
+
+Forts. utveckla. Huvuddesignen för startsidan klar, men är fortfaranda väldigt barebones. Ska börja fila lite på den nu.
