@@ -27,3 +27,5 @@ Forts. utveckla. Huvuddesignen för startsidan klar, men är fortfaranda väldig
 2021-04-19
 
 Börjar bli riktigt nöjd med startsidan. Saknas fortfarande bilder, men det löser jag sen. Måste få till en bakgrundsbild, och börja skriva en bra header med en sorts inledningstext. Nästa problem är att få till så att bilderna på djuren ska länkas till deras respektive sida. Tänker att jag ska ha en liknande sida där men det kan ändras medans jag bygger den. Se bild på startsidans nuvarande status, ligger i planeringen med namnet "2021-04-19 startsida prototyp"
+
+Länk fixad
