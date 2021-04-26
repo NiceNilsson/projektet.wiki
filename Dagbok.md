@@ -33,3 +33,7 @@ Länk fixad
 2021-04-22
 
 Problem med att det blir ett mellanrum mellan Header och nav i subsidorna. Inte löst ännu.
+
+2021-04-26
+
+Problem löst efter samråd med lärare. Arbetade vidare med subsidor, mallen är nästan klar, ska bara lägga till javascript i någon form och sedan börja introducera content.
