@@ -16,10 +16,6 @@ Gjorde digitala bilder av layouten och började föra dagbok. Började skriva p�
 
 Vidare utveckling av layout
 
-2021-05-05
-
-Missat skriva dagbok ett tag. Har jobbat med att få till en responsiv sidebar med javascript under tiden jag inte skrev. Problem har uppstått med att div inte låg i sidebar. Löstes idag dock, problemet var att div hette "Sidebar" istället för "sidebar" >:I
-
 2021-04-01
 
 Utvecklar vidare med layouten. Problem uppstår men lös snabbt. Började jobba med bilderna.
@@ -41,3 +37,7 @@ Problem med att det blir ett mellanrum mellan Header och nav i subsidorna. Inte 
 2021-04-26
 
 Problem löst efter samråd med lärare. Arbetade vidare med subsidor, mallen är nästan klar, ska bara lägga till javascript i någon form och sedan börja introducera content. Fixade även så att man kan hoppa tillbaks till hemsidan om man trycker på header -oavsätt var man är.
+
+2021-05-05
+
+Missat skriva dagbok ett tag. Har jobbat med att få till en responsiv sidebar med javascript under tiden jag inte skrev. Problem har uppstått med att div inte låg i sidebar. Löstes idag dock, problemet var att div hette "Sidebar" istället för "sidebar" >:I
