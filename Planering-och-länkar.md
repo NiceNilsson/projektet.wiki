@@ -22,3 +22,5 @@ Länk till drivedokument med veckoplanering: https://docs.google.com/spreadsheet
 
 https://css-tricks.com/a-guide-to-the-responsive-images-syntax-in-html/ 
 https://torquemag.io/2018/07/web-design-tips/
+
+https://www.orbitmedia.com/blog/web-design-standards/ Använde denna för att bestämma mycket runt designen.
