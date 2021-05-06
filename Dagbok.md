@@ -54,3 +54,6 @@ Känner för att göra så att sidebaren tar upp hela sidan i telefoner. Kan var
 
 Börjar nu med att fixa alla länkar till alla sidor
 
+Alla sidor ihoplänkade, Nu saknas bara content och bilder
+
+
