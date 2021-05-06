@@ -52,3 +52,5 @@ La nu till saker i footer. Endast copyright och kontakt, men tror det räcker s�
 
 Känner för att göra så att sidebaren tar upp hela sidan i telefoner. Kan vara svårt iom att javascript måste ändras. Ska se...
 
+Börjar nu med att fixa alla länkar till alla sidor
+
