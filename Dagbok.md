@@ -45,3 +45,5 @@ Missat skriva dagbok ett tag. Har jobbat med att få till en responsiv sidebar m
 2021-05-06
 
 Finlirade javascript, nu nöjd. Ändrade lite i almänna utseendet, tycker det ser bra ut. Fixade så att mindre skärmar kan se och läsa sidan på ett snyggt sätt. Kan behövas lite till finlir på den fronten. Kvar att göra: Skriva content!!!! 
+
+Lite rädd att börja skriva varje sida innan jag är helt säker på att jag är klar med mallen, för annars måste jag gå in på varje och ändra. Snart där dock.
