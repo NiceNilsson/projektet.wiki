@@ -56,4 +56,12 @@ Börjar nu med att fixa alla länkar till alla sidor
 
 Alla sidor ihoplänkade, Nu saknas bara content och bilder
 
+Buggtestade även lite grand
+
+2021-05-13
+
+Missat att skriva igår, men igår och idag fick jag till allt content som handlar om själva djuren. Nu är det bara kvar att skriva "kontakt" "jakttider" och "copyright", samt lägga till alla bilder.
+
+
+
 
