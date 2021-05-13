@@ -62,6 +62,8 @@ Buggtestade även lite grand
 
 Missat att skriva igår, men igår och idag fick jag till allt content som handlar om själva djuren. Nu är det bara kvar att skriva "kontakt" "jakttider" och "copyright", samt lägga till alla bilder.
 
+Kom på nu att jag måste validera alla sidor :(. ska göras iaf.
+
 
 
 
