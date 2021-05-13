@@ -64,6 +64,16 @@ Missat att skriva igår, men igår och idag fick jag till allt content som handl
 
 Kom på nu att jag måste validera alla sidor :(. ska göras iaf.
 
+Klar med allt content nu :).
+
+Dags för validering >:( 
+
+Css klarade sig. Html hade många fel.
+
+Detta betyder att jag måste gå igenom varje html och fixa den. Detta kommer ta tid. Inte optimalt men nu minns jag detta tills nästa gång.
+
+
+
 
 
 
