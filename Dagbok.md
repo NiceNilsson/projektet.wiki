@@ -86,3 +86,5 @@ Första subsidan fixad, dags o fixa så alla sidor får denna uppdatering.
 
 Gjorde en backup ifall att något går snett.
 
+Haha! nu är alla i mappen viltdjur fixade, klappade, klara. Alla blev validerade. Går nu över till mappen allmänt.
+
