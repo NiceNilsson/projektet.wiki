@@ -84,3 +84,5 @@ Jag ska nu validera alla subsidor. För att se till att det inte tar ett år gö
 
 Första subsidan fixad, dags o fixa så alla sidor får denna uppdatering.
 
+Gjorde en backup ifall att något går snett.
+
