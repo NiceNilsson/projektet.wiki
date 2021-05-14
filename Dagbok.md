@@ -88,3 +88,5 @@ Gjorde en backup ifall att något går snett.
 
 Haha! nu är alla i mappen viltdjur fixade, klappade, klara. Alla blev validerade. Går nu över till mappen allmänt.
 
+Nu är även alla i allmänt mappen validerade. Ska se till så att mallen blir uppdaterad och validerad, samt se till att css:en fortfarande är valid.
+
