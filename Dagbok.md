@@ -82,3 +82,5 @@ Kom även på att jag inte behöve ha alternativ för mina bilder, då den enda 
 
 Jag ska nu validera alla subsidor. För att se till att det inte tar ett år gör jag så att jag validerar en av dem och sedan kopierar jag över den till alla andra, och håller content intakt.
 
+Första subsidan fixad, dags o fixa så alla sidor får denna uppdatering.
+
