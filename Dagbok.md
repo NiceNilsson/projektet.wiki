@@ -80,3 +80,5 @@ Förstasidan helt validerad nu. Inga errors. Fixade alla alts så att bilder kan
 
 Kom även på att jag inte behöve ha alternativ för mina bilder, då den enda sortens bild som visades var 300x300 bilder. Tog bort de andra, alltså 200x200 och 100x100, och sänkte laddningstid på hemsidan med 1 ms. 
 
+Jag ska nu validera alla subsidor. För att se till att det inte tar ett år gör jag så att jag validerar en av dem och sedan kopierar jag över den till alla andra, och håller content intakt.
+
