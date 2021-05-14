@@ -72,8 +72,6 @@ Css klarade sig. Html hade många fel.
 
 Detta betyder att jag måste gå igenom varje html och fixa den. Detta kommer ta tid. Inte optimalt men nu minns jag detta tills nästa gång.
 
+2021-05-14
 
-
-
-
-
+Jobbar med att få till all validering nu. Validator störde sig på att jag hade en figcaption som barn av en länk. Försökte lösa länge. Fick en snilleblixt och bytte ut figcaption till en div vid namn ".figcaption", och bytte ut all css så de var för .figcaption istället. Fungerar nu!
