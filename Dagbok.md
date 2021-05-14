@@ -94,5 +94,9 @@ Allting är nu validerat!
 
 Html är validerat enligt https://validator.w3.org/nu/#file och https://validator.nu/, och css är validerat enligt http://jigsaw.w3.org/css-validator/validator. Javascript är validerat enligt https://beautifytools.com/javascript-validator.php. Fanns två fel där men det var pga att openNav och Closenav används i htmlen, och inte i javascripten.
 
+Allt som saknas nu är att få in bilder sedan klar!
+
+Måste även dubbelkolla allting efter det och skriva passande alts till bilder.
+
 
 
