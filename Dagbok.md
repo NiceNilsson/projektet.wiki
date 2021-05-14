@@ -75,3 +75,8 @@ Detta betyder att jag måste gå igenom varje html och fixa den. Detta kommer ta
 2021-05-14
 
 Jobbar med att få till all validering nu. Validator störde sig på att jag hade en figcaption som barn av en länk. Försökte lösa länge. Fick en snilleblixt och bytte ut figcaption till en div vid namn ".figcaption", och bytte ut all css så de var för .figcaption istället. Fungerar nu!
+
+Förstasidan helt validerad nu. Inga errors. Fixade alla alts så att bilder kan beskrivas för de som behövs.
+
+Kom även på att jag inte behöve ha alternativ för mina bilder, då den enda sortens bild som visades var 300x300 bilder. Tog bort de andra, alltså 200x200 och 100x100, och sänkte laddningstid på hemsidan med 1 ms. 
+
