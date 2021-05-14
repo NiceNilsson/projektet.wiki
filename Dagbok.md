@@ -90,3 +90,9 @@ Haha! nu är alla i mappen viltdjur fixade, klappade, klara. Alla blev validerad
 
 Nu är även alla i allmänt mappen validerade. Ska se till så att mallen blir uppdaterad och validerad, samt se till att css:en fortfarande är valid.
 
+Allting är nu validerat!
+
+Html är validerat enligt https://validator.w3.org/nu/#file och https://validator.nu/, och css är validerat enligt http://jigsaw.w3.org/css-validator/validator. Javascript är validerat enligt https://beautifytools.com/javascript-validator.php. Fanns två fel där men det var pga att openNav och Closenav används i htmlen, och inte i javascripten.
+
+
+
