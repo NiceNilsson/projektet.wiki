@@ -104,5 +104,5 @@ Att tänka på i framtiden: Gör alltid klart mallen först, och se till att den
 
 Försöker få github pages att fungera. Behöver ändra alla mina länkar till relativa. 
 
-
+Alla länkar är nu relativa. Har börjat testa hemsidan på olika saker nu, och ser att den fungerar väldigt bra nästan överallt. Har testat på min 27" skärm, min 24" skärm, min 32" tv, min samsung s9+, min ipad gen 4 och allting verkar fungera bra. Något som går att förbättras är att text ska bli mindre på mindre skärmar.
 
