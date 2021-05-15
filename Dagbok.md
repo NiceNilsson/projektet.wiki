@@ -106,3 +106,8 @@ Försöker få github pages att fungera. Behöver ändra alla mina länkar till 
 
 Alla länkar är nu relativa. Har börjat testa hemsidan på olika saker nu, och ser att den fungerar väldigt bra nästan överallt. Har testat på min 27" skärm, min 24" skärm, min 32" tv, min samsung s9+, min ipad gen 4 och allting verkar fungera bra. Något som går att förbättras är att text ska bli mindre på mindre skärmar.
 
+Fixat så mindre skärmar ser saker o ting bättre.
+
+Kvar att göra: Testa olika webbrowsers, fixa bilder
+
+
