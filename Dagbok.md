@@ -98,7 +98,11 @@ Allt som saknas nu är att få in bilder sedan klar!
 
 Måste även dubbelkolla allting efter det och skriva passande alts till bilder.
 
-Att tänka på i framtiden: Gör alltid klart mallen först, och se till att den är helt validerad innan man börjar skriva content. 
+Att tänka på i framtiden: Gör alltid klart mallen först, och se till att den är helt validerad innan man börjar skriva content.
+
+2021-05-15
+
+Försöker få github pages att fungera. Behöver ändra alla mina länkar till relativa. 
 
 
 
