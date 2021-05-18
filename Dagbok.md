@@ -125,5 +125,7 @@ Testaren klagar även på att jag använder css grid, då den inte fungerar på 
 
 kommenterat all kod o lagt till metadata content.
 
+Alla problem som powermapper upptäckte ska vara lösta nu, ska pusha till git och se.
+
 
 
