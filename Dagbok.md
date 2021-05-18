@@ -110,4 +110,14 @@ Fixat så mindre skärmar ser saker o ting bättre.
 
 Kvar att göra: Testa olika webbrowsers, fixa bilder
 
+2021-05-18
+Bilder fixat
+
+använder https://try.powermapper.com/demo/Report/d801fa2a-ae5f-49db-b33d-6f93ab87ad96 för att testa sidan, vilket visar vissa fel. Ska fixa de nu. Testar även sidan på firefox.
+
+Firefox fungerade fint, hittade inga fel. 
+
+Se planering för bild med upphittade problem.
+
+Löste först problem med att när bilder inte laddades så förändrades sidan så den blev kortare. Ett problem jag inte kan lösa än är url längden, som är över 76 karaktärer lång, men kanske senare.
 
