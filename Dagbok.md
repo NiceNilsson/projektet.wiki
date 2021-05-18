@@ -127,5 +127,7 @@ kommenterat all kod o lagt till metadata content.
 
 Alla problem som powermapper upptäckte ska vara lösta nu, ska pusha till git och se.
 
+Nu är alla problem lösta, förutom att internet explorer inte kan se grid, och att min url är för lång, vilket jag inte riktigt kan ändra på.
+
 
 
