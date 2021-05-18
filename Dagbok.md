@@ -121,3 +121,9 @@ Se planering för bild med upphittade problem.
 
 Löste först problem med att när bilder inte laddades så förändrades sidan så den blev kortare. Ett problem jag inte kan lösa än är url längden, som är över 76 karaktärer lång, men kanske senare.
 
+Testaren klagar även på att jag använder css grid, då den inte fungerar på vissa sökmotorer, men jag bedömer att detta inte är livsviktiktigt, och kommer ignorera det problemet. grid är trots allt grundläggande i min sida.
+
+kommenterat all kod o lagt till metadata content.
+
+
+
