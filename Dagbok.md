@@ -136,7 +136,7 @@ https://tinypng.com/
 för att höja hastigheten på bilderna.
 Ökade på så sätt performance avsevärt på subpages, från 75% till 87%.
 
-Testade hastighet genom att inspektera sidan och använda lighthouse. Se bilder i "planeringmappen"
+Testade hastighet genom att inspektera sidan och använda lighthouse. Se bilder i "planeringmappen", med "lighthouse" i namnet.
 
 Valde dock att endast komprimera bilderna i subsidorna, då de tjänade 84% på att komprimeras. De som jag använder som thumbnails tjänade endast 4% och jag bedömde att det inte var värt det att göra bilderna sämra för den lilla upphöjningen i hastighet.
 
