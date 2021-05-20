@@ -134,10 +134,13 @@ Fixar så att all html kod ser bättre ut med hjälp av https://www.10bestdesign
 Använder:
 https://tinypng.com/
 för att höja hastigheten på bilderna.
+Ökade på så sätt performance avsevärt på subpages, från 75% till 87%.
+
+Testade hastighet genom att inspektera sidan och använda lighthouse. Se bilder i "planeringmappen"
 
 Valde dock att endast komprimera bilderna i subsidorna, då de tjänade 84% på att komprimeras. De som jag använder som thumbnails tjänade endast 4% och jag bedömde att det inte var värt det att göra bilderna sämra för den lilla upphöjningen i hastighet.
 
 Använder för att simulera sidan och testa så att den fungerar på alla ställen.
 https://live.browserstack.com/dashboard#os=Windows&os_version=10&browser=Firefox&browser_version=88.0&zoom_to_fit=true&full_screen=true&resolution=2048x1536&url=https%3A%2F%2Fnicenilsson.github.io%2Fprojektet%2FMallen%2FSubSidor%2FViltdjur%2FLodjur.html&speed=1
 
-Testade hastighet genom att inspektera sidan och använda lighthouse.
+
