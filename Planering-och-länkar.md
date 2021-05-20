@@ -24,3 +24,9 @@ https://css-tricks.com/a-guide-to-the-responsive-images-syntax-in-html/
 https://torquemag.io/2018/07/web-design-tips/
 
 https://www.orbitmedia.com/blog/web-design-standards/ Använde denna för att bestämma mycket runt designen.
+
+https://tinypng.com/
+
+https://live.browserstack.com/dashboard#os=Windows&os_version=10&browser=Firefox&browser_version=88.0&zoom_to_fit=true&full_screen=true&resolution=2048x1536&url=https%3A%2F%2Fnicenilsson.github.io%2Fprojektet%2FMallen%2FSubSidor%2FViltdjur%2FLodjur.html&speed=1
+
+https://try.powermapper.com/demo/Report/d1076a5c-fb66-4102-8b86-9b70d913a377
