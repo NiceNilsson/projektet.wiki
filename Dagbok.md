@@ -129,5 +129,6 @@ Alla problem som powermapper upptäckte ska vara lösta nu, ska pusha till git o
 
 Nu är alla problem lösta, förutom att internet explorer inte kan se grid, och att min url är för lång, vilket jag inte riktigt kan ändra på.
 
+Fixar så att all html kod ser bättre ut med hjälp av https://www.10bestdesign.com/dirtymarkup/ 
 
 
