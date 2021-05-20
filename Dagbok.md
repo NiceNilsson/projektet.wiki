@@ -131,4 +131,11 @@ Nu är alla problem lösta, förutom att internet explorer inte kan se grid, och
 
 Fixar så att all html kod ser bättre ut med hjälp av https://www.10bestdesign.com/dirtymarkup/ 
 
+Använder:
+https://tinypng.com/
+för att höja hastigheten på bilderna.
 
+Använder för att simulera sidan och testa så att den fungerar på alla ställen.
+https://live.browserstack.com/dashboard#os=Windows&os_version=10&browser=Firefox&browser_version=88.0&zoom_to_fit=true&full_screen=true&resolution=2048x1536&url=https%3A%2F%2Fnicenilsson.github.io%2Fprojektet%2FMallen%2FSubSidor%2FViltdjur%2FLodjur.html&speed=1
+
+Testade hastighet genom att inspektera sidan och använda lighthouse.
