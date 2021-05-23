@@ -143,4 +143,15 @@ Valde dock att endast komprimera bilderna i subsidorna, då de tjänade 84% på 
 Använder för att simulera sidan och testa så att den fungerar på alla ställen.
 https://live.browserstack.com/dashboard#os=Windows&os_version=10&browser=Firefox&browser_version=88.0&zoom_to_fit=true&full_screen=true&resolution=2048x1536&url=https%3A%2F%2Fnicenilsson.github.io%2Fprojektet%2FMallen%2FSubSidor%2FViltdjur%2FLodjur.html&speed=1
 
+2021-05-23
+
+Sista inlämningsdag för hemsidan. Tänkte gå igenom och se till så att allt fungerar en sista gång, samt testa/simulera.
+
+Alla länkar fungerar. Hemsidan fungerar bra på både pc och mindre skärmar, t.ex. mobil.
+
+Planen reviderades flera gånger, t.ex. i hur förstasidan skulle se ut, då jag la till flera sidor som copyright, jakttider, och gjorde så att navbaren var statisk, och istället hade en sidebar.
+
+Återvaliderade en gång till, då jag ändrat lite saker sen sist. Alla sidor validerade enligt https://validator.w3.org/, https://jigsaw.w3.org/css-validator/, https://validator.nu/ och http://validator.w3.org/unicorn/ . Simulerade även snabbt med https://live.browserstack.com/dashboard#os=Windows&os_version=10&browser=Firefox&browser_version=88.0&zoom_to_fit=true&full_screen=true&resolution=2048x1536&url=https%3A%2F%2Fnicenilsson.github.io%2Fprojektet%2FMallen%2FSubSidor%2FViltdjur%2FLodjur.html&speed=1 och testade en gång till med https://try.powermapper.com/demo/Report/d801fa2a-ae5f-49db-b33d-6f93ab87ad96
+
+
 
