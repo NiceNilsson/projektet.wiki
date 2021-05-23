@@ -155,5 +155,9 @@ Planen reviderades flera gånger, t.ex. i hur förstasidan skulle se ut, då jag
 
 Powermapper klagar fortfarande bara på att jag har långa urls och att grid inte fungerar på internet explorer- inget att bry sig om.
 
+Bedömer nu att all kod är klar. Enda saken som saknas är dokumentation.
+
+NiceNilsson out.
+
 
 
